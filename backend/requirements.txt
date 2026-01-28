@@ -1,0 +1,5 @@
+pandas
+django
+djangorestframework
+pytest
+pytest-django
